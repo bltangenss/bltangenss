@@ -1,11 +1,11 @@
-<!-- Original artwork and UI assets are stored locally in assets/. -->
+<!-- Ink, silver, and burgundy visual theme, based on the chosen profile avatar. -->
 <p align="center">
-  <img src="assets/cyberpunk-hero.png" width="100%" alt="Tanirberdi — Building ideas. Shipping worlds. An original anime developer above a neon cyberpunk city." />
+  <img src="assets/ink-silver-hero.png" width="100%" alt="Tanirberdi — Building ideas. Crafting experiences. A silver-haired fantasy character amid ink-wash mountains and mist." />
 </p>
 
 <p align="center">
   <a href="#selected-builds"><b>SELECTED BUILDS</b></a> &nbsp; / &nbsp;
-  <a href="#tech-loadout"><b>TECH LOADOUT</b></a> &nbsp; / &nbsp;
+  <a href="#tools--technologies"><b>TOOLS &amp; TECHNOLOGIES</b></a> &nbsp; / &nbsp;
   <a href="https://github.com/bltangenss?tab=repositories"><b>ALL REPOSITORIES ↗</b></a>
 </p>
 
@@ -50,7 +50,7 @@
 
 **Also in the lab** &nbsp; [AI Inspector](https://github.com/bltangenss/ai-inspector) · image classification &nbsp; / &nbsp; [AsylTas](https://github.com/bltangenss/AsylTas) · Android catalog &nbsp; / &nbsp; [Zerdeli Urpaq](https://github.com/bltangenss/zerdeli-urpaq) · registration & analytics
 
-## Tech loadout
+## Tools & technologies
 
 <p>
   <img src="assets/tech-typescript.svg" height="32" alt="TypeScript" />
@@ -67,5 +67,5 @@
 **What keeps me building:** thoughtful product design, practical computer vision, and learning experiences that feel like play.
 
 <p align="center">
-  <img src="assets/footer.svg" width="100%" alt="Code. Learn. Level up." />
+  <img src="assets/footer.svg" width="100%" alt="Ideas. Craft. Code." />
 </p>
