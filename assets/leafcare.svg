@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="184" viewBox="0 0 640 184" role="img" aria-labelledby="title">
+<title id="title">VISION LAB — AI / COMPUTER VISION</title>
+<defs><linearGradient id="bg"><stop stop-color="#0b1020"/><stop offset="1" stop-color="#0e2534"/></linearGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#35e5f5" stroke-opacity=".055"/></pattern></defs>
+<rect x="1" y="1" width="638" height="182" rx="12" fill="url(#bg)" stroke="#35e5f5" stroke-opacity=".25"/>
+<rect x="1" y="1" width="638" height="182" rx="12" fill="url(#grid)"/>
+<path d="M22 40V22H66M574 162H618V144" stroke="#35e5f5" stroke-width="2" fill="none"/>
+<text x="36" y="51" font-family="Consolas,monospace" font-size="17" letter-spacing="3" fill="#35e5f5">PROJECT / 01</text>
+<text x="34" y="103" font-family="Segoe UI,Arial,sans-serif" font-size="33" font-weight="700" letter-spacing="1" fill="#f2f6ff">VISION LAB</text>
+<text x="36" y="140" font-family="Consolas,monospace" font-size="17" letter-spacing="1.5" fill="#abb8d1">AI / COMPUTER VISION</text>
+<g transform="translate(530 92)" fill="none" stroke="#35e5f5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-42 26C-42-20 0-44 43-37C48 5 14 45-26 35Z"/><path d="M-33 38L29-25M-8 13L-12-15M9-4L30 2"/><path opacity=".5" d="M-63-36V-55H-44M44-55H63V-36M63 36V55H44M-44 55H-63V36"/></g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="184" viewBox="0 0 640 184" role="img" aria-labelledby="title">
+<title id="title">CREATIVE WEB — DESIGN / CULTURE</title>
+<defs><linearGradient id="bg"><stop stop-color="#0b1020"/><stop offset="1" stop-color="#27152e"/></linearGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#fb73ca" stroke-opacity=".055"/></pattern></defs>
+<rect x="1" y="1" width="638" height="182" rx="12" fill="url(#bg)" stroke="#fb73ca" stroke-opacity=".25"/>
+<rect x="1" y="1" width="638" height="182" rx="12" fill="url(#grid)"/>
+<path d="M22 40V22H66M574 162H618V144" stroke="#fb73ca" stroke-width="2" fill="none"/>
+<text x="36" y="51" font-family="Consolas,monospace" font-size="17" letter-spacing="3" fill="#fb73ca">PROJECT / 02</text>
+<text x="34" y="103" font-family="Segoe UI,Arial,sans-serif" font-size="33" font-weight="700" letter-spacing="1" fill="#f2f6ff">CREATIVE WEB</text>
+<text x="36" y="140" font-family="Consolas,monospace" font-size="17" letter-spacing="1.5" fill="#abb8d1">DESIGN / CULTURE</text>
+<g transform="translate(530 92)" fill="none" stroke="#fb73ca" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-49 25L0-42L49 25Z"/><path d="M-49-25L0 42L49-25Z"/><circle r="14"/><path d="M-69 0H-57M57 0H69M0-65V-53M0 53V65"/></g>
+</svg>

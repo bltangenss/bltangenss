@@ -1,59 +1,71 @@
-<div align="center">
-
-# Hey, I'm Tanirberdi 👋
-
-### I build web apps, AI-powered tools, and game-like learning products.
-
-I like turning rough ideas into working products: clean interfaces, useful dashboards, and interactive experiences that feel fun to use.
-
-</div>
-
----
-
-## 🚀 What I'm building
-
-- 🎮 **IELTS Quest** — a game-inspired IELTS learning app with cards, dungeon runs, arena combat, and progression systems.
-- 🧠 **AI Inspector** — a web app for detecting AI-generated images using Flask and vision models.
-- 📊 **Education platforms** — registration flows, admin analytics, and tools for learning communities.
-
-## 🧰 Tech I use
-
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-111827?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-111827?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-111827?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Vite-111827?style=for-the-badge&logo=vite&logoColor=646CFF" alt="Vite" />
-  <img src="https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
-  <img src="https://img.shields.io/badge/Flask-111827?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-111827?style=for-the-badge&logo=tailwindcss&logoColor=38B2AC" alt="Tailwind CSS" />
+<!-- Original artwork and UI assets are stored locally in assets/. -->
+<p align="center">
+  <img src="assets/cyberpunk-hero.png" width="100%" alt="Tanirberdi — Building ideas. Shipping worlds. An original anime developer above a neon cyberpunk city." />
 </p>
 
-## ✨ Featured project
-
-<a href="https://github.com/bltangenss/ai-inspector">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=bltangenss&repo=ai-inspector&theme=tokyonight&hide_border=true" alt="AI Inspector repository card" />
-</a>
-
-## 📈 GitHub stats
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=bltangenss&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bltangenss&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<p align="center">
+  <a href="#selected-builds"><b>SELECTED BUILDS</b></a> &nbsp; / &nbsp;
+  <a href="#tech-loadout"><b>TECH LOADOUT</b></a> &nbsp; / &nbsp;
+  <a href="https://github.com/bltangenss?tab=repositories"><b>ALL REPOSITORIES ↗</b></a>
 </p>
 
-## 🎯 Current focus
+<h3 align="center">Hey, I'm Tanirberdi.</h3>
+<p align="center">
+  I build web apps, practical AI tools, and game-inspired learning experiences.<br />
+  Clean interfaces. Useful models. A little extra personality.
+</p>
 
-I'm improving my projects around:
+## Selected builds
 
-- product design and visual polish;
-- game mechanics for learning apps;
-- practical AI tools;
-- clean full-stack web development.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/bltangenss/leafcare-ai"><img src="assets/leafcare.svg" width="100%" alt="01 / Vision Lab" /></a>
+      <h3><a href="https://github.com/bltangenss/leafcare-ai">LeafCare AI ↗</a></h3>
+      <p>Leaf image classification with CNN models, Grad-CAM visualizations, and a Kazakh-language interface.</p>
+      <p><code>React</code> <code>FastAPI</code> <code>PyTorch</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/bltangenss/OnerMektebi"><img src="assets/oner.svg" width="100%" alt="02 / Creative Web" /></a>
+      <h3><a href="https://github.com/bltangenss/OnerMektebi">Өнер мектебі ↗</a></h3>
+      <p>A bilingual arts-school website with Kazakh-inspired design, interactive details, and an admin workspace.</p>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>Supabase</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/bltangenss/ielts-quest"><img src="assets/ielts.svg" width="100%" alt="03 / Quest Mode" /></a>
+      <h3><a href="https://github.com/bltangenss/ielts-quest">IELTS Quest ↗</a></h3>
+      <p>IELTS practice meets game mechanics: cards, dungeon runs, arena combat, and progression systems.</p>
+      <p><code>React</code> <code>JavaScript</code> <code>Vite</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/bltangenss/BaspanaBts"><img src="assets/baspana.svg" width="100%" alt="04 / Model Lab" /></a>
+      <h3><a href="https://github.com/bltangenss/BaspanaBts">Baspana ↗</a></h3>
+      <p>Housing-price prediction with deep learning, model comparisons, and DALE feature-effect analysis.</p>
+      <p><code>Python</code> <code>Deep learning</code> <code>Explainable ML</code></p>
+    </td>
+  </tr>
+</table>
 
----
+**Also in the lab** &nbsp; [AI Inspector](https://github.com/bltangenss/ai-inspector) · image classification &nbsp; / &nbsp; [AsylTas](https://github.com/bltangenss/AsylTas) · Android catalog &nbsp; / &nbsp; [Zerdeli Urpaq](https://github.com/bltangenss/zerdeli-urpaq) · registration & analytics
 
-<div align="center">
+## Tech loadout
 
-**Always building. Always learning.**
+<p>
+  <img src="assets/tech-typescript.svg" height="32" alt="TypeScript" />
+  <img src="assets/tech-react.svg" height="32" alt="React" />
+  <img src="assets/tech-nextjs.svg" height="32" alt="Next.js" />
+  <img src="assets/tech-tailwind.svg" height="32" alt="Tailwind CSS" />
+  <img src="assets/tech-python.svg" height="32" alt="Python" />
+  <img src="assets/tech-fastapi.svg" height="32" alt="FastAPI" />
+  <img src="assets/tech-pytorch.svg" height="32" alt="PyTorch" />
+  <img src="assets/tech-java.svg" height="32" alt="Java" />
+  <img src="assets/tech-sqlite.svg" height="32" alt="SQLite" />
+</p>
 
-</div>
+**What keeps me building:** thoughtful product design, practical computer vision, and learning experiences that feel like play.
+
+<p align="center">
+  <img src="assets/footer.svg" width="100%" alt="Code. Learn. Level up." />
+</p>

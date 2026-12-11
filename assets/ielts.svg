@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="184" viewBox="0 0 640 184" role="img" aria-labelledby="title">
+<title id="title">QUEST MODE — LEARNING / GAMEPLAY</title>
+<defs><linearGradient id="bg"><stop stop-color="#0b1020"/><stop offset="1" stop-color="#211c3b"/></linearGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#b59bff" stroke-opacity=".055"/></pattern></defs>
+<rect x="1" y="1" width="638" height="182" rx="12" fill="url(#bg)" stroke="#b59bff" stroke-opacity=".25"/>
+<rect x="1" y="1" width="638" height="182" rx="12" fill="url(#grid)"/>
+<path d="M22 40V22H66M574 162H618V144" stroke="#b59bff" stroke-width="2" fill="none"/>
+<text x="36" y="51" font-family="Consolas,monospace" font-size="17" letter-spacing="3" fill="#b59bff">PROJECT / 03</text>
+<text x="34" y="103" font-family="Segoe UI,Arial,sans-serif" font-size="33" font-weight="700" letter-spacing="1" fill="#f2f6ff">QUEST MODE</text>
+<text x="36" y="140" font-family="Consolas,monospace" font-size="17" letter-spacing="1.5" fill="#abb8d1">LEARNING / GAMEPLAY</text>
+<g transform="translate(530 92)" fill="none" stroke="#b59bff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-34-27H34Q44-27 48-14L57 29Q60 46 44 44L24 27H-24L-44 44Q-60 46-57 29L-48-14Q-44-27-34-27Z"/><path d="M-32-7V15M-43 4H-21"/><circle cx="27" cy="-2" r="4"/><circle cx="39" cy="11" r="4"/><path d="M-12-48L0-37L12-48"/></g>
+</svg>
