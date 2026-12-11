@@ -1,66 +1,49 @@
-<p align="center">
-  <samp>WEB &nbsp; / &nbsp; MACHINE LEARNING &nbsp; / &nbsp; MOBILE</samp>
-</p>
+<!-- Selected public team projects. Artwork is self-contained SVG. -->
 
-<p align="center">
-  <a href="#selected-projects">Projects</a> &nbsp; · &nbsp;
-  <a href="#stack">Stack</a> &nbsp; · &nbsp;
-  <a href="https://github.com/bltangenss?tab=repositories">Repositories ↗</a>
-</p>
+<picture>
+    <source media="(max-width: 600px)" srcset="assets/archive/header-mobile.svg" />
+    <img src="assets/archive/header.svg" width="100%" alt="Project archive — selected team projects" />
+  </picture>
 
-<img src="assets/rule.svg" width="100%" alt="" />
+<a href="https://github.com/foxfordkz-cyber/qadamxbcc">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/archive/saq-bol-mobile.svg" />
+    <img src="assets/archive/saq-bol.svg" width="100%" alt="Saq Bol — Behavioral and graph risk scoring, transfer holds, a bank-call check, and a SOC workspace. Team project. Next.js · FastAPI · PostgreSQL · Redis" />
+  </picture>
+</a>
 
-## Selected projects
+<p align="right"><a href="https://github.com/foxfordkz-cyber/qadamxbcc">Source code</a> &nbsp; · &nbsp; <a href="https://saq-bol-bcc.zerdeliportald.workers.dev/mobile?tour=1">Interactive demo ↗</a></p>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/bltangenss/leafcare-ai"><img src="assets/work-leafcare.svg" width="100%" alt="Computer vision" /></a>
-      <h3><a href="https://github.com/bltangenss/leafcare-ai">LeafCare AI</a></h3>
-      <p>CNN leaf classification with Grad-CAM visualizations and a Kazakh interface.</p>
-      <p><code>React</code> <code>FastAPI</code> <code>PyTorch</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/bltangenss/OnerMektebi"><img src="assets/work-oner.svg" width="100%" alt="Web and design" /></a>
-      <h3><a href="https://github.com/bltangenss/OnerMektebi">Өнер мектебі</a></h3>
-      <p>Bilingual arts-school website with enrollment forms, galleries, and an admin panel.</p>
-      <p><code>Next.js</code> <code>TypeScript</code> <code>Supabase</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/bltangenss/ielts-quest"><img src="assets/work-ielts.svg" width="100%" alt="Interactive learning" /></a>
-      <h3><a href="https://github.com/bltangenss/ielts-quest">IELTS Quest</a></h3>
-      <p>Game-based IELTS practice with cards, dungeon runs, and progression.</p>
-      <p><code>React</code> <code>JavaScript</code> <code>Vite</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/bltangenss/BaspanaBts"><img src="assets/work-baspana.svg" width="100%" alt="Machine learning" /></a>
-      <h3><a href="https://github.com/bltangenss/BaspanaBts">Baspana</a></h3>
-      <p>Housing-price prediction, model evaluation, and DALE feature-effect analysis.</p>
-      <p><code>Python</code> <code>Deep learning</code> <code>Explainable ML</code></p>
-    </td>
-  </tr>
-</table>
+<a href="https://github.com/foxfordkz-cyber/qadamx-taraz">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/archive/qadam-business-mobile.svg" />
+    <img src="assets/archive/qadam-business.svg" width="100%" alt="Qadam Business — Voice-based sales and debt tracking. Kazakh and Russian input, with review before saving. Team project. React · TypeScript · FastAPI · PostgreSQL" />
+  </picture>
+</a>
 
-## Stack
+<p align="right"><a href="https://github.com/foxfordkz-cyber/qadamx-taraz">Source code</a> &nbsp; · &nbsp; <a href="https://qadamx-taraz.pages.dev">Website ↗</a></p>
 
-<p>
-  <img src="assets/tool-typescript.svg" height="32" alt="TypeScript" />
-  <img src="assets/tool-react.svg" height="32" alt="React" />
-  <img src="assets/tool-nextjs.svg" height="32" alt="Next.js" />
-  <img src="assets/tool-tailwind.svg" height="32" alt="Tailwind CSS" />
-  <img src="assets/tool-python.svg" height="32" alt="Python" />
-  <img src="assets/tool-fastapi.svg" height="32" alt="FastAPI" />
-  <img src="assets/tool-pytorch.svg" height="32" alt="PyTorch" />
-  <img src="assets/tool-java.svg" height="32" alt="Java" />
-  <img src="assets/tool-sqlite.svg" height="32" alt="SQLite" />
-</p>
+<a href="https://github.com/foxfordkz-cyber/qadamxpavlodar">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/archive/green-pavlodar-mobile.svg" />
+    <img src="assets/archive/green-pavlodar.svg" width="100%" alt="Green Pavlodar — Planting plans, cost estimates, and long-term forecasts. From a map selection to crew tasks and inspections. Team project. React · TypeScript · MapLibre" />
+  </picture>
+</a>
 
-## More projects
+<p align="right"><a href="https://github.com/foxfordkz-cyber/qadamxpavlodar">Source code</a> &nbsp; · &nbsp; <a href="https://green-pavlodar-mock.pages.dev">Demo with sample data ↗</a></p>
 
-| Project | Focus |
-| :--- | :--- |
-| [AI Inspector](https://github.com/bltangenss/ai-inspector) | AI-generated image classification · Flask · ViT |
-| [AsylTas](https://github.com/bltangenss/AsylTas) | Android catalog · Java · SQLite |
-| [Zerdeli Urpaq](https://github.com/bltangenss/zerdeli-urpaq) | Registration and analytics · Next.js · TypeScript |
+<a href="https://github.com/foxfordkz-cyber/qazaq-loc-qa">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/archive/qazaq-loc-qa-mobile.svg" />
+    <img src="assets/archive/qazaq-loc-qa.svg" width="100%" alt="Qazaq Loc QA — Kazakh game-localization checks for ARB files. Explained findings, editor decisions, and Flutter checks. Team project. JavaScript · Python · Flutter" />
+  </picture>
+</a>
+
+<p align="right"><a href="https://github.com/foxfordkz-cyber/qazaq-loc-qa">Source code</a></p>
+
+<picture>
+    <source media="(max-width: 600px)" srcset="assets/archive/stack-mobile.svg" />
+    <img src="assets/archive/stack.svg" width="100%" alt="Technologies used across the featured projects" />
+  </picture>
+
+<p align="center"><a href="https://github.com/bltangenss?tab=repositories">All repositories ↗</a></p>

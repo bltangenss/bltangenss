@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="230" viewBox="0 0 640 230" role="img" aria-labelledby="title">
+<title id="title">Project technologies: Next.js, React, TypeScript, Python, FastAPI, PostgreSQL, Redis, Node.js, Flutter, MapLibre</title>
+<defs><linearGradient id="paper" x2="1" y2=".4"><stop stop-color="#121314"/><stop offset="1" stop-color="#1e1c1e"/></linearGradient><linearGradient id="silver"><stop stop-color="#706963"/><stop offset=".55" stop-color="#ddd6cb"/><stop offset="1" stop-color="#706963"/></linearGradient></defs>
+<path d="M1 1H619L639 21V229H21L1 209Z" fill="url(#paper)" stroke="#48423f"/>
+<text x="36" y="42" fill="#ae9991" font-size="15" font-family="Consolas,monospace" letter-spacing="2">TECHNOLOGIES IN THESE PROJECTS</text><text x="36" y="89" fill="#d7cfc4" font-size="24" font-family="Consolas,monospace" >Next.js · React · TypeScript</text><text x="36" y="133" fill="#d7cfc4" font-size="24" font-family="Consolas,monospace" >Python · FastAPI · PostgreSQL</text><text x="36" y="177" fill="#d7cfc4" font-size="24" font-family="Consolas,monospace" >Node.js · Flutter · MapLibre</text>
+</svg>

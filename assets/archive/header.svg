@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-labelledby="title">
+<title id="title">Project archive — selected team projects</title>
+<defs><linearGradient id="paper" x2="1" y2=".4"><stop stop-color="#121314"/><stop offset="1" stop-color="#1e1c1e"/></linearGradient><linearGradient id="silver"><stop stop-color="#706963"/><stop offset=".55" stop-color="#ddd6cb"/><stop offset="1" stop-color="#706963"/></linearGradient></defs>
+<path d="M1 1H1179L1199 21V229H21L1 209Z" fill="url(#paper)" stroke="#48423f"/>
+<path d="M38 33H98" stroke="#98545c" stroke-width="4"/><text x="38" y="68" fill="#b3a59b" font-size="16" font-family="Consolas,monospace" letter-spacing="2">SELECTED WORK / TEAM PROJECTS</text><text x="34" y="159" fill="#e7e0d6" font-size="76" font-family="Georgia,Times New Roman,serif" >Project archive.</text><text x="38" y="204" fill="#a9a19a" font-size="17" font-family="Consolas,monospace" letter-spacing="1">FINTECH  /  CITY TOOLS  /  LOCALIZATION</text><g transform="translate(1030 113)" fill="none" stroke="url(#silver)" stroke-width="1.2"><path d="M-72 0Q-27-78 42-45Q105-13 56 46Q12 92-45 33Q-80-10-24-44Q30-74 61-15Q91 46 14 58Q-57 70-63-1Z"/><path d="M-99 0H-82M82 0H99M0-90V-73M0 73V90" stroke="#98545c"/><circle r="65" opacity=".3"/><path d="M-34 3L0-31L34 3L0 37Z" opacity=".5"/></g>
+</svg>
