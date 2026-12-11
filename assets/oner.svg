@@ -7,5 +7,5 @@
 <text x="36" y="51" font-family="Consolas,monospace" font-size="17" letter-spacing="3" fill="#fb73ca">PROJECT / 02</text>
 <text x="34" y="103" font-family="Segoe UI,Arial,sans-serif" font-size="33" font-weight="700" letter-spacing="1" fill="#f2f6ff">CREATIVE WEB</text>
 <text x="36" y="140" font-family="Consolas,monospace" font-size="17" letter-spacing="1.5" fill="#abb8d1">DESIGN / CULTURE</text>
-<g transform="translate(530 92)" fill="none" stroke="#fb73ca" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-49 25L0-42L49 25Z"/><path d="M-49-25L0 42L49-25Z"/><circle r="14"/><path d="M-69 0H-57M57 0H69M0-65V-53M0 53V65"/></g>
+<g transform="translate(530 92)" fill="none" stroke="#fb73ca" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-43 43L-22-20L30-43L48-25L25 27Z"/><path d="M-43 43L1-1M-22-20L25 27M30-43L48-61L66-43L48-25"/><circle cx="6" cy="-6" r="7"/><path opacity=".5" d="M-60 61H58M-60-26V-49H-37"/></g>
 </svg>
