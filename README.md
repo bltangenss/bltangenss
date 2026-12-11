@@ -1,45 +1,47 @@
-<h3>Web apps, AI &amp; interactive experiences.</h3>
+<p align="center">
+  <samp>WEB &nbsp; / &nbsp; MACHINE LEARNING &nbsp; / &nbsp; MOBILE</samp>
+</p>
 
-I build web applications, experiment with computer vision, and create game-inspired learning tools.
-
-[Projects](#projects) &nbsp; · &nbsp; [Stack](#stack) &nbsp; · &nbsp; [All repositories ↗](https://github.com/bltangenss?tab=repositories)
+<p align="center">
+  <a href="#selected-projects">Projects</a> &nbsp; · &nbsp;
+  <a href="#stack">Stack</a> &nbsp; · &nbsp;
+  <a href="https://github.com/bltangenss?tab=repositories">Repositories ↗</a>
+</p>
 
 <img src="assets/rule.svg" width="100%" alt="" />
 
-## Projects
+## Selected projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/bltangenss/leafcare-ai"><img src="assets/work-leafcare.svg" width="100%" alt="Computer vision" /></a>
-      <h3><a href="https://github.com/bltangenss/leafcare-ai">LeafCare AI ↗</a></h3>
-      <p>Leaf image classification with CNN models, Grad-CAM visualizations, and a Kazakh-language interface.</p>
+      <h3><a href="https://github.com/bltangenss/leafcare-ai">LeafCare AI</a></h3>
+      <p>CNN leaf classification with Grad-CAM visualizations and a Kazakh interface.</p>
       <p><code>React</code> <code>FastAPI</code> <code>PyTorch</code></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/bltangenss/OnerMektebi"><img src="assets/work-oner.svg" width="100%" alt="Web and design" /></a>
-      <h3><a href="https://github.com/bltangenss/OnerMektebi">Өнер мектебі ↗</a></h3>
-      <p>A bilingual arts-school website with Kazakh-inspired design, interactive details, and an admin workspace.</p>
+      <h3><a href="https://github.com/bltangenss/OnerMektebi">Өнер мектебі</a></h3>
+      <p>Bilingual arts-school website with enrollment forms, galleries, and an admin panel.</p>
       <p><code>Next.js</code> <code>TypeScript</code> <code>Supabase</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/bltangenss/ielts-quest"><img src="assets/work-ielts.svg" width="100%" alt="Interactive learning" /></a>
-      <h3><a href="https://github.com/bltangenss/ielts-quest">IELTS Quest ↗</a></h3>
-      <p>IELTS practice meets game mechanics: cards, dungeon runs, arena combat, and progression systems.</p>
+      <h3><a href="https://github.com/bltangenss/ielts-quest">IELTS Quest</a></h3>
+      <p>Game-based IELTS practice with cards, dungeon runs, and progression.</p>
       <p><code>React</code> <code>JavaScript</code> <code>Vite</code></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/bltangenss/BaspanaBts"><img src="assets/work-baspana.svg" width="100%" alt="Machine learning" /></a>
-      <h3><a href="https://github.com/bltangenss/BaspanaBts">Baspana ↗</a></h3>
-      <p>Housing-price prediction with deep learning, model comparisons, and DALE feature-effect analysis.</p>
+      <h3><a href="https://github.com/bltangenss/BaspanaBts">Baspana</a></h3>
+      <p>Housing-price prediction, model evaluation, and DALE feature-effect analysis.</p>
       <p><code>Python</code> <code>Deep learning</code> <code>Explainable ML</code></p>
     </td>
   </tr>
 </table>
-
-**More projects** &nbsp; [AI Inspector](https://github.com/bltangenss/ai-inspector) · image classification &nbsp; / &nbsp; [AsylTas](https://github.com/bltangenss/AsylTas) · Android catalog &nbsp; / &nbsp; [Zerdeli Urpaq](https://github.com/bltangenss/zerdeli-urpaq) · registration & analytics
 
 ## Stack
 
@@ -54,3 +56,11 @@ I build web applications, experiment with computer vision, and create game-inspi
   <img src="assets/tool-java.svg" height="32" alt="Java" />
   <img src="assets/tool-sqlite.svg" height="32" alt="SQLite" />
 </p>
+
+## More projects
+
+| Project | Focus |
+| :--- | :--- |
+| [AI Inspector](https://github.com/bltangenss/ai-inspector) | AI-generated image classification · Flask · ViT |
+| [AsylTas](https://github.com/bltangenss/AsylTas) | Android catalog · Java · SQLite |
+| [Zerdeli Urpaq](https://github.com/bltangenss/zerdeli-urpaq) | Registration and analytics · Next.js · TypeScript |
